@@ -100,7 +100,7 @@ The goal of this project is to classify text messages as **spam** or **ham** (no
 
 ## 📄 License
 
-This project is licensed under the MIT License – see the `LICENSE` file for details.
+This project is licensed under the Apache 2.0 License – see the `LICENSE` file for details.
 
 ---
 
